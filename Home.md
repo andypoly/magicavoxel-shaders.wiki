@@ -1,14 +1,14 @@
 Welcome to the magicavoxel-shaders wiki!
 
-Landscape shader
+## Landscape shader
 
 ![landscape](https://i.imgur.com/FQdlRCE.jpg)
 
-Superformula
+## Superformula
 
 ![superformula](https://i.imgur.com/6kpmuFS.jpg)
 
-Iso-weave
+## Iso-weave
 
 ![weave](https://i.imgur.com/MsQAhZH.jpg)
 
