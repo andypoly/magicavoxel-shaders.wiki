@@ -2,7 +2,7 @@ Welcome to the magicavoxel-shaders wiki!
 
 Landscape shader
 
-![landscape](https://imgur.com/z0w1tCX)
+![landscape](https://imgur.com/FQdlRCE)
 
 Superformula
 
