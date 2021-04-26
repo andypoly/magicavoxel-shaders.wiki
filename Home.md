@@ -12,5 +12,8 @@ Welcome to the magicavoxel-shaders wiki!
 
 ![weave](https://i.imgur.com/MsQAhZH.jpg)
 
+## Spiral Ramp
+
+![image](https://imgur.com/Wkfi4q6.jpg)
 
 
