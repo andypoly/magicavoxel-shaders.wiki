@@ -2,15 +2,15 @@ Welcome to the magicavoxel-shaders wiki!
 
 ## Landscape shader
 
-![landscape](https://i.imgur.com/FQdlRCE.jpg)
+<img src="https://i.imgur.com/FQdlRCE.jpg" width="50%" height="50%">
 
 ## Superformula
 
-![superformula](https://i.imgur.com/6kpmuFS.jpg)
+<img src="https://i.imgur.com/6kpmuFS.jpg" width="50%" height="50%">
 
 ## Iso-weave
 
-![weave](https://i.imgur.com/MsQAhZH.jpg)
+<img src="https://i.imgur.com/MsQAhZH.jpg" width="50%" height="50%">
 
 ## Spiral Ramp
 
