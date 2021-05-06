@@ -16,4 +16,6 @@ Welcome to the magicavoxel-shaders wiki!
 
 ![image](https://imgur.com/Wkfi4q6.jpg)
 
+## Spiral Ramp Square
 
+![image](https://imgur.com/lDxrvZB.jpg)
